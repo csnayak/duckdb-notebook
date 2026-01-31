@@ -1,0 +1,37 @@
+[workspace]
+channels = ["conda-forge"]
+name = "analytics_using_duckdb"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+duckdb-ui = "duckdb -ui"
+setup-adbc = "dbc install duckdb"
+post-install = "dbc install duckdb"
+marimo-edit = "marimo edit"
+
+[dependencies]
+python = "3.13.*"
+duckdb = ">=1.4.3,<2"
+duckdb-cli = ">=1.4.3,<2"
+starship = ">=1.20.1"
+zsh = ">=5.9"
+ruff = ">=0.8.0"
+# Marimo notebook
+marimo = ">=0.10.0"
+pyzmq = ">=26.0.0"
+# Data science libraries
+pandas = ">=2.2.0"
+pyarrow = ">=18.0.0"
+polars = ">=1.0.0"
+# Visualization
+matplotlib = ">=3.9.0"
+plotly = ">=5.24.0"
+seaborn = ">=0.13.0"
+# SQL tools
+sqlglot = ">=25.0.0"
+
+[pypi-dependencies]
+dbc = "*"
+duckdb-engine = "*"
+adbc-driver-manager = "*"

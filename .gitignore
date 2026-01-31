@@ -1,0 +1,50 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# DuckDB
+*.duckdb
+*.duckdb.wal
+databases/*.duckdb
+databases/*.db
+
+# Data files (large datasets)
+data/raw/*.csv
+data/raw/*.parquet
+data/raw/*.json
+data/processed/*.csv
+data/processed/*.parquet
+data/processed/*.json
+
+# Outputs
+outputs/reports/*.pdf
+outputs/reports/*.html
+outputs/visualizations/*.png
+outputs/visualizations/*.jpg
+outputs/visualizations/*.svg
+
+# IDE
+.vscode/settings.json.bak
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Zsh
+.zsh/.zcompdump*
+.zsh/.zsh_history

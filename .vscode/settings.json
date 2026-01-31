@@ -1,0 +1,46 @@
+{
+  // Python configuration
+  "python.defaultInterpreterPath": "${workspaceFolder}/.pixi/envs/default/bin/python",
+  "python.terminal.activateEnvironment": false,
+  // Terminal configuration
+  "terminal.integrated.env.linux": {
+    "PIXI_PROJECT_ROOT": "${workspaceFolder}",
+    "PIXI_PROJECT_NAME": "analytics_using_duckdb",
+    "STARSHIP_CONFIG": "${workspaceFolder}/starship.toml",
+    "ZDOTDIR": "${workspaceFolder}/.zsh"
+  },
+  "terminal.integrated.fontFamily": "FiraCode Nerd Font",
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.defaultProfile.linux": "zsh",
+  // Font configuration
+  "editor.fontFamily": "'FiraCode Nerd Font', 'Fira Code', monospace",
+  "editor.fontSize": 14,
+  "editor.fontLigatures": true,
+  "editor.lineHeight": 1.6,
+  // Theme configuration
+  "workbench.colorTheme": "Default Dark Modern",
+  "workbench.iconTheme": "vs-seti",
+  // File exclusions
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/*.pyc": true
+  },
+  // File associations
+  "files.associations": {
+    "*.sql": "sql",
+    "*.duckdb": "duckdb"
+  },
+  // Editor formatting
+  "editor.formatOnSave": true,
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit",
+      "source.fixAll": "explicit"
+    }
+  },
+  "[sql]": {
+    "editor.defaultFormatter": "inferrinizzard.prettier-sql-vscode"
+  }
+}

@@ -1,0 +1,50 @@
+SET autoinstall_known_extensions=1;
+SET autoload_known_extensions=1;
+
+-- Install common extensions
+INSTALL httpfs;
+INSTALL parquet;
+INSTALL json;
+INSTALL excel;
+INSTALL spatial;
+INSTALL postgres_scanner;
+INSTALL sqlite_scanner;
+INSTALL zipfs;
+
+-- Load common extensions
+LOAD httpfs;
+LOAD parquet;
+LOAD json;
+LOAD excel;
+LOAD spatial;
+LOAD postgres_scanner;
+LOAD sqlite_scanner;
+LOAD zipfs;
+
+-- DuckDB Configuration for Analytics Project
+-- Display settings
+.mode duckbox
+.headers on
+.nullvalue NULL
+
+-- Performance settings
+SET enable_progress_bar = true;
+SET enable_profiling = true;
+SET threads = 4;
+
+-- Memory settings
+SET memory_limit = '4GB';
+SET temp_directory = '/tmp/duckdb';
+
+-- Output formatting
+SET enable_object_cache = true;
+
+-- Default timezone
+SET TimeZone = 'UTC';
+
+-- Query optimization
+SET enable_optimizer = true;
+
+-- Informative messages
+.print 'DuckDB Analytics Environment Loaded'
+.print 'Type .help for available commands'
